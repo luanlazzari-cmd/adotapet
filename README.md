@@ -60,6 +60,7 @@ RN01: (Descreva aqui a regra de negócio implementada)
 3. Diagrama Entidade-Relacionamento (DER)
 (Atualize o diagrama abaixo incluindo a entidade ADOCAO e seu relacionamento com PET)
 
+```
 erDiagram
     PET {
         int id PK
@@ -68,3 +69,4 @@ erDiagram
         int idade_meses
         boolean disponivel
     }
+```
